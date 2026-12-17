@@ -1,34 +1,45 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Page 3 - Contact Me</title>
+  <title>Page 3 - My Favorite Things</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <!-- Photo 9: Used as a repeating tiled background -->
-<body background="https://picsum.photos" text="yellow" style="font-family: 'Courier New', monospace;">
+<body style="background-image: url('https://picsum.photos');">
 
-  <p style="background-color: black; font-size: 20px;">
-    <a href="index.html" style="color: lime;">Page 1</a> | 
-    <a href="page2.html" style="color: lime;">Page 2</a> | 
-    <a href="page3.html" style="color: lime;">Page 3</a>
-  </p>
+  <div class="nav">
+    <a href="index.html">Page 1</a>
+    <a href="page2.html">Page 2</a>
+    <a href="page3.html">Page 3</a>
+  </div>
 
-  <h1 style="background-color: purple;">PAGE 3: SEND ME A MESSAGE</h1>
+  <h1>PAGE 3: MY FAVORITE THINGS!!!</h1>
 
-  <!-- Photo 10: Random photo above the form -->
-  <img src="https://picsum.photos" width="400" height="100" border="8">
+  <!-- Giant flashing/scrolling text -->
+  <marquee direction="right" bgcolor="red">
+    <h2>THESE ARE THE BEST THINGS EVER!!!</h2>
+  </marquee>
 
-  <form style="background-color: blue; width: 350px; padding: 15px;">
-    Name:<br>
-    <input type="text"><br><br>
+  <!-- Ugly box with unreadable color contrast -->
+  <div style="background-color: yellow; color: orange; border: 10px dotted purple; padding: 15px; width: 500px;">
+    <h3>My Top 3 Favorite Foods:</h3>
+    <ul>
+      <li>McDonald's Chicken Nuggets</li>
+      <li>Steak</li>
+      <li>Boba</li>
+    </ul>
+  </div>
 
-    Email:<br>
-    <input type="text"><br><br>
+  <br>
 
-    Message:<br>
-    <textarea rows="4" cols="30"></textarea><br><br>
+  <!-- Photo 10: Stretched out banner photo -->
+  <img src="https://picsum.photos" width="700" height="90"><br>
 
-    <input type="submit" value="SEND NOW">
-  </form>
+  <div style="background-color: black; color: white; padding: 15px; width: 400px;">
+    <h3>Cool Websites You Should Visit:</h3>
+    <p><a href="https://example.com" style="color: red; font-size: 28px;">Click Here For Free Stuff!</a></p>
+    <p><a href="index.html" style="color: lime; font-size: 10px;">Go back to Page 1 (tiny link)</a></p>
+  </div>
 
 </body>
 </html>
