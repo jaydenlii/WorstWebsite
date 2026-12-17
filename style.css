@@ -1,0 +1,52 @@
+/* Clashing neon background and Comic Sans everywhere */
+body {
+  background-color: lime;
+  color: magenta;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  margin: 50px;
+}
+
+/* Giant, poorly aligned headings */
+h1 {
+  background-color: yellow;
+  color: red;
+  border: 10px dashed blue;
+  text-align: right;
+  font-size: 45px;
+}
+
+/* Ugly navigation bar */
+.nav {
+  background-color: blue;
+  padding: 15px;
+  border: 8px dotted orange;
+}
+
+.nav a {
+  color: yellow;
+  font-size: 24px;
+  margin-right: 30px;
+  background-color: red;
+}
+
+/* Clashing borders on all 10 photos */
+img {
+  border: 12px ridge purple;
+  margin: 10px;
+}
+
+/* Ugly table styling for Page 2 */
+table {
+  background-color: cyan;
+  border: 15px double red;
+  color: black;
+}
+
+/* Ugly form styling for Page 3 */
+form {
+  background-color: blue;
+  color: yellow;
+  border: 10px groove lime;
+  width: 350px;
+  padding: 20px;
+}
